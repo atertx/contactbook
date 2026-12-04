@@ -5,7 +5,8 @@
 
  
 void print_menu() { 
-    printf("\n===== Contact Book 2 =====\n"); 
+
+    printf("\n===== Contact Book 1 =====\n"); 
     printf("1. Add a contact\n"); 
     printf("2. List all contacts\n"); 
     printf("3. Quit\n"); 
